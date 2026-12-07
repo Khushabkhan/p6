@@ -1,1 +1,1 @@
-First file
+This is program 6 of git
